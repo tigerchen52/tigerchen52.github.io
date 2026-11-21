@@ -27,7 +27,7 @@ ___
  <img src="https://img.shields.io/badge/Demo-Live-blue" height="20">
  </a> <a href="https://github.com/tigerchen52/ai_teachability">
  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge" width="50" height="13"></a>
-<a href="https://www.linkedin.com/feed/update/urn:li:activity:7449435644738551809/">
+<a href="https://www.linkedin.com/pulse/how-ai-reshaping-education-lihu-chen-z6gee/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" height="20">
 </a>
 <br>
