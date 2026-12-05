@@ -69,23 +69,21 @@ ___
 
 ___
 
+
+
 ### Contact
 
 I am open to discussions and collaborations. Feel free to reach out!
 
-**Email**:[firstname].[lastname][AT]inria.fr  or  [firstname].[lastname][AT]polytechnique.edu
+**Email**  
+[firstname].[lastname][AT]inria.fr  
+[firstname].[lastname][AT] polytechnique.edu
 
-**Office**: Office 1025
+**Office — Room 1025**  
+Bâtiment Alan Turing, Inria Saclay  
+Campus de l'École Polytechnique  
+1 rue Honoré d’Estienne d’Orves  
+91120 Palaiseau, France
 
-Bâtiment Alan Turing
-
-1 rue Honoré d’Estienne d’Orves
-
-Campus de l’École Polytechnique
-
-91120 Palaiseau
-
-Coordonnées GPS :
-+48° 42′ 52.11″, +2° 12′ 20.78″
 
 
