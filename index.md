@@ -85,5 +85,8 @@ Campus de l'École Polytechnique
 1 rue Honoré d’Estienne d’Orves  
 91120 Palaiseau, France
 
+[📍 View on Google Maps](https://www.google.com/maps/search/?api=1&query=48.714475,2.2057722)
+
+<iframe src="https://maps.google.com/maps?q=48.714475,2.2057722&z=16&output=embed" width="100%" height="280" style="border:0;border-radius:8px;" loading="lazy" allowfullscreen></iframe>
 
 
