@@ -15,6 +15,8 @@ ___
 
 📢📢 **News**
 
+* Our work "Answerability Estimation in Foundation Models" has been accepted at ICLR 2027  <br>
+
 * Our paper "Latent Debate" has been accepted at NeurIPS 2026 <a href="https://arxiv.org/pdf/2512.01909">
   <img src="https://img.shields.io/badge/PDF-arxiv-10868" alt="PDF Badge" width="50" height="13">
   </a> <br>
@@ -36,12 +38,7 @@ ___
   <img src="https://img.shields.io/badge/PDF-arxiv-10868" alt="PDF Badge" width="50" height="13">
  </a> <a href="https://agentcoma.github.io/">
   <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge" width="50" height="13"></a>  <br>
-  
-* Our query-level uncertainty has been accepted at ICLR 2026 <a href="https://arxiv.org/abs/2506.09669">
-  <img src="https://img.shields.io/badge/PDF-arxiv-10868" alt="PDF Badge" width="50" height="13">
- </a> <a href="https://github.com/tigerchen52/query_level_uncertainty">
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge" width="50" height="13"></a>  <br>
-  
+    
 
 
 ___
