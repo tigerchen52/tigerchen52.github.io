@@ -15,31 +15,15 @@ ___
 
 📢📢 **News**
 
-* Our work "Answerability Estimation in Foundation Models" has been accepted at ICLR 2027  <br>
+* Our work *Answerability Estimation in Foundation Models* has been accepted at **ICLR 2027**. [![Paper](https://img.shields.io/badge/Paper-2EA44F?style=flat-square)](https://openreview.net/forum?id=9qhFrlcwIi) 
 
-* Our paper "Latent Debate" has been accepted at NeurIPS 2026 <a href="https://arxiv.org/pdf/2512.01909">
-  <img src="https://img.shields.io/badge/PDF-arxiv-10868" alt="PDF Badge" width="50" height="13">
-  </a> <br>
+* Our paper *Latent Debate* has been accepted at **NeurIPS 2026**. [![Paper](https://img.shields.io/badge/Paper-2EA44F?style=flat-square)](https://arxiv.org/abs/2512.01909) [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/XiangYin2021/LatentDebate)
 
- * Our survey about the role of small models has been accepted by Computational Linguistics <a href="https://arxiv.org/pdf/2409.06857">
-  <img src="https://img.shields.io/badge/PDF-arxiv-10868" alt="PDF Badge" width="50" height="13">
-  </a> <br>
+* Our survey on the role of small models has been published in **Computational Linguistics**. [![Paper](https://img.shields.io/badge/Paper-2EA44F?style=flat-square)](https://doi.org/10.1162/COLI.a.652) [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/tigerchen52/awesome_role_of_small_models)
 
-* A small demo about how AI is changing teaching <a href="https://chenlihu.com/ai_teachability/">
- <img src="https://img.shields.io/badge/Demo-Live-blue" height="20">
- </a> <a href="https://github.com/tigerchen52/ai_teachability">
- <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge" width="50" height="13"></a>
-<a href="https://www.linkedin.com/pulse/how-ai-reshaping-education-lihu-chen-z6gee/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white" height="20">
-</a>
-<br>
-  
-* Our benchmark AgentComa has been accepted at ACL 2026 <a href="https://arxiv.org/abs/2508.19988">
-  <img src="https://img.shields.io/badge/PDF-arxiv-10868" alt="PDF Badge" width="50" height="13">
- </a> <a href="https://agentcoma.github.io/">
-  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge" width="50" height="13"></a>  <br>
-    
+* Our benchmark *AgentComa* has been accepted at **ACL 2026**. [![Paper](https://img.shields.io/badge/Paper-2EA44F?style=flat-square)](https://arxiv.org/abs/2508.19988) [![Project](https://img.shields.io/badge/Project-2563eb?style=flat-square)](https://agentcoma.github.io/)
 
+* A small demo about how AI is changing teaching. [![Demo](https://img.shields.io/badge/Demo-2563eb?style=flat-square)](https://chenlihu.com/ai_teachability/) [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/tigerchen52/ai_teachability) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/pulse/how-ai-reshaping-education-lihu-chen-z6gee/)
 
 ___
 
