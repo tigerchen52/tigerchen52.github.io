@@ -10,6 +10,7 @@
 [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/Lihuchen)
 [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lihu-chen-43482a284/)
 [![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://twitter.com/LihuChen)
+---
 
 ___
 
@@ -69,5 +70,9 @@ Campus de l'École Polytechnique
 [📍 View on Google Maps](https://www.google.com/maps/search/?api=1&query=48.714475,2.2057722)
 
 <iframe src="https://maps.google.com/maps?q=48.714475,2.2057722&z=16&output=embed" width="100%" height="280" style="border:0;border-radius:8px;" loading="lazy" allowfullscreen></iframe>
+
+
+
+[![Page Views](https://hits.sh/tigerchen52.github.io.svg?label=Page%20Views&color=0077b6)](https://hits.sh/tigerchen52.github.io/)
 
 
